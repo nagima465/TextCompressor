@@ -1,0 +1,7 @@
+01 - letters without a count ("ABC")
+02 - trailing incomplete count ("5A3")
+03 - backslash at the end of the line
+04 - zero count ("0A")
+05 - invalid escape ("\x")
+06 - error on the second line of a multi-line file
+07 - absurdly large count

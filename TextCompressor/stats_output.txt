@@ -1,0 +1,4 @@
+=== DECOMPRESSION REPORT ===
+Input File:       compressed.txt (36 chars)
+Output File:      restored.txt (52 chars)
+Status:           SUCCESS

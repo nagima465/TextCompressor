@@ -1,0 +1,13 @@
+01 - sample from the assignment (runs, multi-line, digits)
+02 - empty file
+03 - single character
+04 - no repeated characters (file grows, warning case)
+05 - digits only
+06 - backslashes only and mixed with a letter
+07 - letters, colon, backslashes and digits together
+08 - digits stuck to letters
+09 - long runs (100 and 12, multi-digit counts)
+10 - spaces and special characters
+11 - blank lines and a trailing newline
+12 - non-ASCII characters (UTF-8)
+13 - tab characters
