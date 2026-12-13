@@ -1,5 +1,0 @@
-=== COMPRESSION REPORT ===
-Input File:       examples/raw_input.txt (52 chars)
-Output File:      /tmp/x.txt (36 chars)
-Space Saved:      16 chars (30.77%)
-Status:           SUCCESS

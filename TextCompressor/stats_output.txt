@@ -1,4 +1,4 @@
 === DECOMPRESSION REPORT ===
-Input File:       compressed.txt (36 chars)
-Output File:      restored.txt (52 chars)
-Status:           SUCCESS
+Input File:       src/bad.txt (3 chars)
+Status:           ERROR - corrupted compressed file
+Details:          line 1, position 1: character 'A' has no count before it

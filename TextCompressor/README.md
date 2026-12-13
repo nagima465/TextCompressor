@@ -5,9 +5,9 @@ Command-line tool that compresses text files with run-length encoding (RLE) and 
 
 | | |
 |---|---|
-| **Presentation** | `<PASTE PRESENTATION LINK HERE>` |
-| **Video demo**   | `<PASTE VIDEO LINK HERE>` |
-| **Author**       | `<YOUR NAME>` |
+| **Presentation** | `<https://github.com/nagima465/TextCompressor/blob/master/TextCompressor/docs/Presentation.pdf>` |
+| **Video demo**   | `<https://youtu.be/BnRHvODNq7w>` |
+| **Author**       | `<Nagima>` |
 
 ## Overview
 
